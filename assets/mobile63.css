@@ -16,7 +16,7 @@
  select,input[type=text],textarea{font-size:16px}
 }
 @media(max-width:590px){
- .boutique .boutique-cases{padding:4px;gap:2px;max-width:calc(100% - 20px);width:385px;display:grid;grid-template-columns:1fr 1fr;border-radius:24px;top:8px}
+ .boutique .boutique-cases{padding:4px;gap:2px;max-width:calc(100% - 20px);width:385px;display:grid;grid-template-columns:1fr 1fr;border-radius:24px;top:2px}
  .boutique .boutique-cases button{width:100%;font-size:13px;padding:4px;white-space:normal}
  .boutique .boutique-name b{font-size:15px}
  .boutique .boutique-name span{font-size:12px}
@@ -30,3 +30,31 @@
  .house-stage[data-instrument]{height:calc(100dvh - var(--top) - env(safe-area-inset-bottom));min-height:0}
 }
 
+@media(max-width:1080px){
+ .top nav[data-open=true]{max-height:calc(100dvh - var(--top) - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain}
+ .top .menu-toggle,.top .env-toggle{min-height:44px;align-items:center}
+}
+@media(max-width:900px) and (min-width:602px) and (min-height:520px){
+ .bench:not(.bench--immersive) .bench-stage{height:calc(100dvh - var(--top) - 100px);min-height:436px;position:relative;top:0}
+}
+@media(max-height:490px) and (orientation:landscape){
+ .bench:not(.bench--immersive) .bench-stage{position:relative;top:0}
+}
+/* Keep the top shelf visible on the outer display and in split windows. */
+@media(max-width:760px),(max-height:510px) and (orientation:landscape){
+ .boutique .boutique-cases{display:grid;grid-template-columns:.85fr 1fr 1.08fr 1.22fr;gap:1px;left:50%;width:min(460px,calc(100% - 16px));max-width:none;top:3px;padding:3px;border-radius:28px}
+ .boutique .boutique-cases button.glass-btn{min-width:0;min-height:44px;padding:0 1px;text-align:center;justify-content:center;white-space:nowrap;font-size:0}
+ .boutique .boutique-cases button.glass-btn:after{font:500 clamp(12px,3.4vw,14px)/1 system-ui;letter-spacing:-.02em}
+ .boutique .boutique-cases [data-case=film]:after{content:'Film' / ''}
+ .boutique .boutique-cases [data-case=digital]:after{content:'Digital' / ''}
+ .boutique .boutique-cases [data-case=wide]:after{content:'21–35 mm' / ''}
+ .boutique .boutique-cases [data-case=long]:after{content:'50–135 mm' / ''}
+}
+@media(max-height:685px) and (max-width:590px){
+ .house-copy .house-lede{display:none}
+ .house-copy h1{font-size:21px}
+ .house-stage:not([data-instrument]){min-height:556px}
+}
+@media(max-height:490px) and (orientation:landscape){
+ .house-stage:not([data-instrument]){min-height:360px}
+}
