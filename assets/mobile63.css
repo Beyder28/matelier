@@ -1,0 +1,32 @@
+/* Keep model gestures local. The page outside the instrument can zoom normally. */
+@media(pointer:coarse),(max-width:760px){
+ body{padding-inline:env(safe-area-inset-left) env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
+ .house{min-height:0}
+ .house-copy{padding:10px 16px;gap:6px}
+ .house-copy .row{display:none}
+ .house-copy h1{font-size:clamp(23px,4.8vw,31px)}
+ .house-lede{font:15px/1.25 var(--font-serif)}
+ .house-stage{height:clamp(490px,calc(100dvh - var(--top) - 116px),940px)}
+ .boutique .boutique-name{min-height:44px}
+ .boutique .boutique-cases button{min-height:44px}
+ .house:has(.boutique[data-instrument]){display:block;height:auto;min-height:0}
+ .house:has(.boutique[data-instrument]) .house-copy,.house:has(.boutique[data-instrument]) .house-foot{display:none}
+ .house-stage[data-instrument]{height:calc(100dvh - var(--top) - env(safe-area-inset-bottom));min-height:0}
+ .bench:not(.bench--immersive) .bench-stage{height:clamp(446px,calc(82dvh - var(--top)),800px)}
+ select,input[type=text],textarea{font-size:16px}
+}
+@media(max-width:590px){
+ .boutique .boutique-cases{padding:4px;gap:2px;max-width:calc(100% - 20px);width:385px;display:grid;grid-template-columns:1fr 1fr;border-radius:24px;top:8px}
+ .boutique .boutique-cases button{width:100%;font-size:13px;padding:4px;white-space:normal}
+ .boutique .boutique-name b{font-size:15px}
+ .boutique .boutique-name span{font-size:12px}
+}
+@media(max-height:490px) and (orientation:landscape){
+ .house-copy,.house-foot{display:none}
+ .house{display:block;height:auto}
+ .house-stage,.bench:not(.bench--immersive) .bench-stage{height:calc(100dvh - var(--top));min-height:270px}
+}
+@media(horizontal-viewport-segments:2),(vertical-viewport-segments:2){
+ .house-stage[data-instrument]{height:calc(100dvh - var(--top) - env(safe-area-inset-bottom));min-height:0}
+}
+

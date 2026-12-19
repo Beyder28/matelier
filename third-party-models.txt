@@ -1,0 +1,105 @@
+Historical reference credits only. This distribution includes the 40 independent studies. No third-party GLB files are included.
+
+M ATELIER: THIRD-PARTY 3D MODELS
+
+The 3D model files named below are adapted from models made by the people credited here and
+shared by them under Creative Commons licences. Each keeps its creator’s geometry, materials and
+textures. Every one has been modified; the changes are listed under each file.
+
+None is an official Leica model, none is manufacturer CAD, and no creator has endorsed this
+project. “Leica” and its product names are trademarks of Leica Camera AG. M Atelier is a personal,
+non-commercial project.
+
+------------------------------------------------------------------------
+“Leica M2 Summicron 35” by RetroVertex
+Creator: https://sketchfab.com/retrovertex
+Source: https://sketchfab.com/3d-models/leica-m2-summicron-35-6869e7b449cf4196a03a22ef84d87bed
+Licence: Creative Commons Attribution 4.0 International
+         https://creativecommons.org/licenses/by/4.0/
+Original file SHA-256: 6edfa285d9be5f175d156e166b5fc29615c60e77817325f5118d288f5a4594ae
+
+  Adapted file: models/m2/ (Leica M2)
+  Changes:
+   - Lens removed: the 1,977 triangles that lie wholly in front of the body covering and inside the lens barrel's radius (barrel, front glass, the two flat shapes behind it, two stray triangles and the red index dot). 12,038 triangles of body remain.
+   - Placed in the site's frame: scaled by 21.865 mm per source unit, and moved so the origin is the centre of the modelled front lens element, taken back to the front face of the body covering, where the creator’s lens barrel begins. The source's own hierarchy and transforms are untouched beneath one added node.
+   - Added by M Atelier: a plain matte recess, 49.2 mm across and 3 mm deep, closing the round hole the lens leaves. The source body is a hollow shell with nothing behind that hole. The recess is a blank; it is not a model of the lens mount.
+   - 9 textures that are one flat colour stored at 4 px instead of 1024 px. They draw the same.
+   - Identical vertices shared; positions, normals and texture coordinates stored at reduced precision (14, 10 and 12 bits) so the file needs no decoder.
+   - Textures re-encoded for the web and kept inside the file: colour maps as WebP, data maps (normal, metal and roughness, occlusion, clearcoat) as JPEG without chroma subsampling.
+   - Two detail levels written. Close inspection: 12,230 triangles (every triangle kept), textures at their original 1024 px. Everyday and mobile: 12,230 triangles, textures at 512 px.
+
+  Adapted file: models/x-summicron-35-retrovertex/ (Summicron 35 mm from RetroVertex’s M2)
+  Changes:
+   - Body removed (12,038 triangles). The 1,977 triangles kept are those that lie wholly in front of the body covering and inside the lens barrel's radius.
+   - Placed in the site's frame: scaled by 21.865 mm per source unit, and moved so the origin is the centre of the modelled front lens element, taken back to the front face of the body covering, where the creator’s lens barrel begins. The source's own hierarchy and transforms are untouched beneath one added node.
+   - 9 textures that are one flat colour stored at 4 px instead of 1024 px. They draw the same.
+   - Identical vertices shared; positions, normals and texture coordinates stored at reduced precision (14, 10 and 12 bits) so the file needs no decoder.
+   - Textures re-encoded for the web and kept inside the file: colour maps as WebP, data maps (normal, metal and roughness, occlusion, clearcoat) as JPEG without chroma subsampling.
+   - Two detail levels written. Close inspection: 1,977 triangles (every triangle kept), textures at their original 1024 px. Everyday and mobile: 1,977 triangles, textures at 512 px.
+
+------------------------------------------------------------------------
+“Leica camera M6” by Kenkento3D (kenkento.zapater)
+Creator: https://sketchfab.com/kenkento.zapater
+Source: https://sketchfab.com/3d-models/leica-camera-m6-8bba2917f2634e91ab04b92ff20baa4b
+Licence: Creative Commons Attribution 4.0 International
+         https://creativecommons.org/licenses/by/4.0/
+Inside the file: The creator credits the leather texture to Free3DTextureHD, whose terms allow it inside a project, including a website, but not sold, shared as a texture on its own, or claimed as one’s own. Here it stays embedded in the model file and is not offered separately.
+Original file SHA-256: c755bd8af1b264e16d06a977e5aa91759dc718c5e9e5e2e008a8e79feab2f8fe
+
+  Adapted file: models/m6-classic/ (Leica M6)
+  Changes:
+   - Lens removed: the four meshes under the node “Cylinder.001_4” (8,724 triangles). The ten body meshes remain. This is the same division as the separated body in the pack.
+   - Checked against the pack's own separated file: the same 47,950 triangles, with bounds agreeing to within 1e-6 source units.
+   - Placed in the site's frame: scaled by 30.682 mm per source unit, turned half a turn about the vertical so the lens faces the site’s front, and moved so the origin is the axis of the creator’s focus ring, taken back to the front face of the body covering, where the creator’s lens meets the body. The source's own hierarchy and transforms are untouched beneath one added node.
+   - Alpha blending switched off on “leica_black”: the material is flagged as blended but its colour is fully opaque, and the flag made far surfaces show through near ones in a real-time viewer.
+   - 6 textures that are one flat colour stored at 4 px instead of 1024 px. They draw the same.
+   - Identical vertices shared; positions, normals and texture coordinates stored at reduced precision (14, 10 and 12 bits) so the file needs no decoder.
+   - Textures re-encoded for the web and kept inside the file: colour maps as WebP, data maps (normal, metal and roughness, occlusion, clearcoat) as JPEG without chroma subsampling.
+   - Two detail levels written. Close inspection: 47,950 triangles (every triangle kept), textures at their original 1024 px. Everyday and mobile: 24,340 triangles (simplified), textures at 512 px.
+
+  Adapted file: models/x-summicron-35-kenkento/ (Summicron 35 mm from Kenkento3D’s M6)
+  Changes:
+   - Body removed (47,950 triangles). The four lens meshes under “Cylinder.001_4” are kept and named as in the pack's separated lens: barrel, focus ring, aperture ring, front element.
+   - Checked against the pack's own separated file: the same 8,724 triangles, with bounds agreeing to within 1e-6 source units.
+   - Placed in the site's frame: scaled by 30.682 mm per source unit, turned half a turn about the vertical so the lens faces the site’s front, and moved so the origin is the axis of the creator’s focus ring, taken back to the front face of the body covering, where the creator’s lens meets the body. The source's own hierarchy and transforms are untouched beneath one added node.
+   - Alpha blending switched off on “leica_black”: the material is flagged as blended but its colour is fully opaque, and the flag made far surfaces show through near ones in a real-time viewer.
+   - 6 textures that are one flat colour stored at 4 px instead of 1024 px. They draw the same.
+   - Identical vertices shared; positions, normals and texture coordinates stored at reduced precision (14, 10 and 12 bits) so the file needs no decoder.
+   - Textures re-encoded for the web and kept inside the file: colour maps as WebP, data maps (normal, metal and roughness, occlusion, clearcoat) as JPEG without chroma subsampling.
+   - Two detail levels written. Close inspection: 8,724 triangles (every triangle kept), textures at their original 1024 px. Everyday and mobile: 8,724 triangles, textures at 512 px.
+
+------------------------------------------------------------------------
+“Leica M3” by ScaryPlasmon
+Creator: https://sketchfab.com/ScaryPlasmon
+Source: https://sketchfab.com/3d-models/leica-m3-6b246557439644c7a1869d9a80e50162
+Licence: Creative Commons Attribution 4.0 International
+         https://creativecommons.org/licenses/by/4.0/
+Original file SHA-256: d894cdb7a939aa578e253e87b296b0b52c83d9f32aa1dfe49e2ecec6d24a3c8e
+
+  Adapted file: models/x-m3-custom/ (Custom M3 by ScaryPlasmon)
+  Changes:
+   - Nothing removed: body and lens are shown together, as supplied. Their geometry is shared between meshes and cannot be divided without guessing.
+   - Placed in the site's frame: scaled by 22.311 mm per source unit, and moved so the origin is the axis of the creator’s lens, taken back to the main front face of the body. The source's own hierarchy and transforms are untouched beneath one added node.
+   - Identical vertices shared; positions, normals and texture coordinates stored at reduced precision (14, 10 and 12 bits) so the file needs no decoder.
+   - Textures re-encoded for the web and kept inside the file: colour maps as WebP, data maps (normal, metal and roughness, occlusion, clearcoat) as JPEG without chroma subsampling.
+   - Two detail levels written. Close inspection: 180,105 triangles (simplified from 350,489), textures at their original 1024 px. Everyday and mobile: 60,506 triangles (simplified), textures at 512 px.
+
+------------------------------------------------------------------------
+“Leica Summicron with a lot of wear and dust” by mavkish
+Creator: https://sketchfab.com/mavkish
+Source: https://sketchfab.com/3d-models/leica-summicron-with-a-lot-of-wear-and-dust-bbdcc16a4f7f4bb1a4d93061bfb6d0d5
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+         https://creativecommons.org/licenses/by-nc-sa/4.0/
+         Non-commercial use only. Adaptations carry the same licence.
+Original file SHA-256: 9e91374244395c0b69b1958c5c9e65ba54d5b2a576c83cdbcaf62c32c848d772
+
+  Adapted file: models/x-summicron-35-asph-mavkish/ (Summicron-M 35 mm ASPH., worn, by mavkish)
+  Offered under the same licence, Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+  Changes:
+   - Nothing removed: the lens is shown complete, as supplied.
+   - Placed in the site's frame: scaled by 28.508 mm per source unit, turned half a turn about the vertical so the lens faces the site’s front, and moved so the origin is the lens axis at the seating face of the modelled bayonet plate. The source's own hierarchy and transforms are untouched beneath one added node.
+   - 1 texture that is one flat colour stored at 4 px instead of 1024 px. They draw the same.
+   - Identical vertices shared; positions, normals and texture coordinates stored at reduced precision (14, 10 and 12 bits) so the file needs no decoder.
+   - Textures re-encoded for the web and kept inside the file: colour maps as WebP, data maps (normal, metal and roughness, occlusion, clearcoat) as JPEG without chroma subsampling.
+   - Two detail levels written. Close inspection: 149,985 triangles (simplified from 240,822), textures at their original 1024 px. Everyday and mobile: 51,803 triangles (simplified), textures at 512 px.
+

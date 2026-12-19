@@ -1,0 +1,1 @@
+import{b as e}from"./index-BTs-SByb.js";import{r as t}from"./wrapped-BvG8jpug.js";var n=new e(void 0,`./`);typeof window<`u`&&t()&&(window.__handSound=n);export{n as t};
