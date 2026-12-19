@@ -58,3 +58,6 @@
 @media(max-height:490px) and (orientation:landscape){
  .house-stage:not([data-instrument]){min-height:360px}
 }
+@media (pointer:coarse),(max-width:950px){
+ .boutique .boutique-note[data-testid=boutique-loading]{pointer-events:none;left:50%;right:auto;top:auto;bottom:10px;transform:translateX(-50%);font-size:12px;white-space:nowrap}
+}
